@@ -26,8 +26,8 @@ Aulas teóricas contêm o .pptx apresentado e aulas práticas contêm o código 
 | 3   | **Tokens e NFTs** — história dos tokens, fungível x não-fungível, Hedera Token Service (HTS), chaves de um token, criar token, criar coleção NFT, mintar NFT | Teoria                | ✅     |
 | 4   | **Tokens e NFTs** — Criar token, criar coleção NFT, mintar NFT                                                                                               | Prática               | ✅     |
 | 5   | **Smart contracts: conceitos e Solidity básico** — EVM, gas, estado, eventos, variáveis, funções, modifiers, mappings, primeiro contrato no Remix            | Teoria + Prática leve | ⏳     |
-| 6   | **Smart contracts na Hedera** — deploy na testnet, chamar funções pelo SDK, ler eventos, integrar contrato e token                                           | Prática               | ⏳     |
-| 7   | **Arquitetura de uma aplicação completa** — on-chain x off-chain, Mirror Node, carteiras, HCS para registro de eventos, oráculos, segurança                  | Teoria                | ⏳     |
+| 6   | **Smart contracts na Hedera** — deploy na testnet, chamar funções pelo SDK, ler eventos, integrar contrato e token                                           | Prática               | ✅     |
+| 7   | **Arquitetura de uma aplicação completa** — on-chain x off-chain, Mirror Node, carteiras, HCS para registro de eventos, oráculos, segurança                  | Teoria                | ✅     |
 
 ## Pré-requisitos gerais
 
