@@ -1,0 +1,22 @@
+{
+  "name": "hedera-encontro4-nfts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Oficina de NFTs na Hedera testnet: criar colecao, mintar com imagem, transferir, queimar e montar uma galeria",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "verificar": "node 00-verificar-ambiente.js",
+    "colecao": "node 01-criar-colecao.js",
+    "mintar": "node 02-mintar-nft.js",
+    "carteira": "node 03-criar-carteira.js",
+    "transferir": "node 04-transferir-nft.js",
+    "consultar": "node 05-consultar-colecao.js",
+    "queimar": "node 06-queimar-nft.js",
+    "galeria": "node 07-gerar-galeria.js"
+  },
+  "dependencies": {
+    "@hiero-ledger/sdk": "^2.70.0",
+    "dotenv": "^16.4.5"
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+.env
+contas.json
+estado.json
+metadados/
+galeria.html
